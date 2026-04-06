@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AVE Utilaj</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #f4a300;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: black;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+    }
+    h2 {
+      color: #333;
+    }
+    .contact {
+      background: #f4a300;
+      padding: 15px;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AVE UTILAJ</h1>
+  <p>Servicii profesionale pentru utilaje</p>
+</header>
+
+<nav>
+  <a href="#">Acasă</a>
+  <a href="#servicii">Servicii</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+  <h2>Bine ai venit!</h2>
+  <p>Oferim servicii profesionale pentru utilaje, rapide și de încredere.</p>
+
+  <h2 id="servicii">Serviciile noastre</h2>
+  <ul>
+    <li>Service utilaje</li>
+    <li>Alezări mobile</li>
+    <li>Lucrări cu bostanga</li>
+  </ul>
+
+  <div class="contact" id="contact">
+    <p>📞 Telefon: 0723 389 791</p>
+    <p>📧 Email: marian.ave@yahoo.com</p>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2026 AVE Utilaj</p>
+</footer>
+
+</body>
+</html>
